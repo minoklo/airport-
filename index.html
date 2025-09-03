@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Қалалық кітапхана</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">📚 Қалалық кітапхана</div>
+    <nav>
+      <ul>
+        <li><a href="#search">Іздеу</a></li>
+        <li><a href="#catalog">Каталог</a></li>
+        <li><a href="#order">Тапсырыс</a></li>
+        <li><a href="#booking">Оқу залы</a></li>
+        <li><a href="#news">Жаңалықтар</a></li>
+        <li><a href="#login">Кіру</a></li>
+      </ul>
+    </nav>
+    <div class="language-switch">
+      <button>Қаз</button>
+      <button disabled>Рус</button>
+      <button disabled>Eng</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="search">
+      <h2>Кітап іздеу</h2>
+      <form>
+        <input type="text" placeholder="Атауы..." />
+        <input type="text" placeholder="Авторы..." />
+        <input type="text" placeholder="Тақырыбы..." />
+        <button type="submit">Іздеу</button>
+      </form>
+    </section>
+
+    <section id="catalog">
+      <h2>Электронды каталог</h2>
+      <div class="book-card">📖 <strong>Абай жолы</strong><br> М. Әуезов</div>
+      <div class="book-card">📖 <strong>Менің атым Қожа</strong><br> Б. Соқпақбаев</div>
+    </section>
+
+    <section id="order">
+      <h2>Кітапқа тапсырыс беру</h2>
+      <form>
+        <input type="text" placeholder="Кітап атауы" />
+        <input type="text" placeholder="Оқырман ID" />
+        <button type="submit">Тапсырыс беру</button>
+      </form>
+    </section>
+
+    <section id="booking">
+      <h2>Оқу залына бронь</h2>
+      <form>
+        <input type="date" />
+        <input type="time" />
+        <input type="text" placeholder="Аты-жөніңіз" />
+        <button type="submit">Бронь жасау</button>
+      </form>
+    </section>
+
+    <section id="news">
+      <h2>Жаңалықтар</h2>
+      <article>
+        <h3>Жаңа кітаптар келді!</h3>
+        <p>2025 жылғы жаңа әдебиеттер сөреге қойылды. Келіп көріңіз!</p>
+      </article>
+    </section>
+
+    <section id="login">
+      <h2>Кіру / Тіркелу</h2>
+      <form>
+        <input type="text" placeholder="Пайдаланушы аты" />
+        <input type="password" placeholder="Құпиясөз" />
+        <button type="submit">Кіру</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
